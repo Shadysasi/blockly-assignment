@@ -1,0 +1,23 @@
+
+[
+  { "latitude": 17.385044, "longitude": 78.486671, "timestamp": "2024-07-20T10:00:00Z" },
+  { "latitude": 17.387600, "longitude": 78.486672, "timestamp": "2024-07-20T10:00:05Z" },
+  { "latitude": 17.389800, "longitude": 78.488000, "timestamp": "2024-07-20T10:00:10Z" },
+  { "latitude": 17.392000, "longitude": 78.489500, "timestamp": "2024-07-20T10:00:15Z" },
+  { "latitude": 17.394500, "longitude": 78.491000, "timestamp": "2024-07-20T10:00:20Z" },
+  { "latitude": 17.396000, "longitude": 78.493500, "timestamp": "2024-07-20T10:00:25Z" },
+  { "latitude": 17.397500, "longitude": 78.496000, "timestamp": "2024-07-20T10:00:30Z" },
+  { "latitude": 17.399000, "longitude": 78.498500, "timestamp": "2024-07-20T10:00:35Z" },
+  { "latitude": 17.400500, "longitude": 78.501000, "timestamp": "2024-07-20T10:00:40Z" },
+  { "latitude": 17.402000, "longitude": 78.503500, "timestamp": "2024-07-20T10:00:45Z" },
+  { "latitude": 17.403500, "longitude": 78.506000, "timestamp": "2024-07-20T10:00:50Z" },
+  { "latitude": 17.405000, "longitude": 78.508500, "timestamp": "2024-07-20T10:00:55Z" },
+  { "latitude": 17.406500, "longitude": 78.511000, "timestamp": "2024-07-20T10:01:00Z" },
+  { "latitude": 17.408000, "longitude": 78.513500, "timestamp": "2024-07-20T10:01:05Z" },
+  { "latitude": 17.409500, "longitude": 78.516000, "timestamp": "2024-07-20T10:01:10Z" },
+  { "latitude": 17.411000, "longitude": 78.518500, "timestamp": "2024-07-20T10:01:15Z" },
+  { "latitude": 17.412500, "longitude": 78.521000, "timestamp": "2024-07-20T10:01:20Z" },
+  { "latitude": 17.414000, "longitude": 78.523500, "timestamp": "2024-07-20T10:01:25Z" },
+  { "latitude": 17.415500, "longitude": 78.526000, "timestamp": "2024-07-20T10:01:30Z" },
+  { "latitude": 17.417000, "longitude": 78.528500, "timestamp": "2024-07-20T10:01:35Z" }
+]
